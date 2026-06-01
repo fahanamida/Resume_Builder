@@ -104,7 +104,7 @@ function Preview({userInputs,finished,resumeId,setUserInputs}) {
       }
 
       {/* Back to instructions */}
-      <Link className='btn' to={'/instructions'}><IoMdArrowBack style={{fontSize:'30px'}} />Back</Link>
+      <Link className='btn' to={'/instruction'}><IoMdArrowBack style={{fontSize:'30px'}} />Back</Link>
     </Stack>
 
     <Box component="section" className='mt-5' sx={{ p: 2}}>
